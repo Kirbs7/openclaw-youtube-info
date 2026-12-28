@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the OddzStudio OpenClaw YouTube connector handles channel data.">
+  <title>Privacy policy | OddzStudio OpenClaw</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">OddzStudio OpenClaw</a>
+    <nav aria-label="Site"><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav>
+  </header>
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="lead">This policy applies to the OddzStudio OpenClaw connector used by authorized operators of the OddzStudio and Dr. Crumb YouTube channels.</p>
+    <section aria-labelledby="data">
+      <h2 id="data">Data we access</h2>
+      <p>The connector uses YouTube API Services. With your Google authorization, it verifies the selected channel’s ID and name, retrieves channel or video analytics such as views, watch time, and subscriber changes, and checks the ID, channel, and visibility of videos it uploads. Google handles sign-in and issues OAuth credentials to the connector.</p>
+      <p>For an approved upload, the connector sends the selected video, title, description, visibility, and audience and synthetic-media declarations to YouTube.</p>
+    </section>
+    <section aria-labelledby="use">
+      <h2 id="use">How we use and share the data</h2>
+      <p>We use channel data to confirm the upload destination, answer analytics requests, and report upload outcomes. When you request a report in OpenClaw, the configured OpenAI model processes the results needed to answer that request. OAuth credentials stay outside model inputs. Each venture’s connection is scoped to its own channel. We do not sell this data or use it for advertising.</p>
+      <p>Google’s handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Our use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+    </section>
+    <section aria-labelledby="storage">
+      <h2 id="storage">Storage and retention</h2>
+      <p>OAuth credentials are protected by the Windows operating system during enrollment and stored in a restricted credential store on the studio’s OVH server. Requested reports can appear in private OpenClaw chat history. Upload proposals and receipts can contain video metadata, timestamps, and upload status.</p>
+      <p>Analytics are retrieved when requested. The operator reviews retained YouTube API data and refreshes or deletes it within the applicable YouTube retention period. This review includes copies in chat records, logs, and backups. The studio’s original media files are managed separately from data obtained through the YouTube APIs.</p>
+    </section>
+    <section aria-labelledby="choices">
+      <h2 id="choices">Revocation, deletion, and contact</h2>
+      <p>You can revoke access in <a href="https://security.google.com/settings/security/permissions">Google Account permissions</a>. To ask the studio to disconnect a channel, delete stored data, or answer a privacy question, email <a href="mailto:nimandmallow.studio@gmail.com?subject=OpenClaw%20privacy%20request">nimandmallow.studio@gmail.com</a>. Include the affected channel and the data concerned. Keep credentials and verification codes out of email.</p>
+      <p>The studio handles deletion requests as soon as possible and within seven calendar days. Following revocation without a separate deletion request, it removes associated stored API data as soon as possible and within 30 calendar days. These are operator-managed procedures.</p>
+      <p>Deleting connector data does not delete data or uploaded videos from YouTube. Use <a href="https://studio.youtube.com/">YouTube Studio</a> to manage those records.</p>
+    </section>
+  </main>
+</body>
+</html>
